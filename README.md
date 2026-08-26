@@ -1,6 +1,6 @@
 # Olá, eu sou o Luiz David 👋
 
-**Desenvolvedor Full Stack & Automação Industrial** baseado em Manaus, AM.
+**Desenvolvedor Full Stack & Automação Industrial** em Manaus, AM.
 
 Sou focado no desenvolvimento de APIs de alta performance, microsserviços e integração de sistemas com Visão Computacional e IoT. Tenho experiência prática no ecossistema **Node.js (NestJS)**, **Python (FastAPI/Flask)**, **C# (.NET)** e front-ends modernos com **React** e **TypeScript**.
 
