@@ -2,11 +2,10 @@
 
 **Desenvolvedor Full Stack & Automação Industrial** em Manaus, AM.
 
-Sou focado no desenvolvimento de APIs de alta performance, microsserviços e integração de sistemas com Visão Computacional e IoT. Tenho experiência prática no ecossistema **Node.js (NestJS)**, **Python (FastAPI/Flask)**, **C# (.NET)** e front-ends modernos com **React** e **TypeScript**.
+Sou focado no desenvolvimento de APIs de alta performance, microsserviços e integração de sistemas com Visão Computacional e IoT. Tenho experiência prática no ecossistema **Node.js (NestJS)**, **Python (FastAPI/Flask)**, **C# (.NET)** e front-ends modernos com **React** e **TypeScript** além de **PHP** e **Laravel** .
 
 📫 **Como me encontrar:**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/luiz-david-034a432b5)
-[![Email](https://img.shields.io/badge/Email-luizdavidx798%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:luizdavidx798@gmail.com)
 
 ---
 
@@ -23,6 +22,8 @@ Sou focado no desenvolvimento de APIs de alta performance, microsserviços e int
 **Linguagens & Back-end:**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
