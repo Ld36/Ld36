@@ -2,7 +2,7 @@
 
 **Desenvolvedor Full Stack & Automação Industrial** em Manaus, AM.
 
-Sou focado no desenvolvimento de APIs de alta performance, microsserviços e integração de sistemas com Visão Computacional e IoT. Tenho experiência prática no ecossistema **Node.js (NestJS)**, **Python (FastAPI/Flask)**, **C# (.NET)** e front-ends modernos com **React** e **TypeScript** além de **PHP** e **Laravel** .
+Sou focado no desenvolvimento de APIs de alta performance, microsserviços e integração de sistemas com Visão Computacional e IoT. Tenho experiência prática no ecossistema **Node.js (NestJS)**, **Python (FastAPI/Flask)**, **C# (.NET)**, além de **PHP** e **Laravel** e front-ends modernos com **React** e **TypeScript** .
 
 📫 **Como me encontrar:**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/luiz-david-034a432b5)
